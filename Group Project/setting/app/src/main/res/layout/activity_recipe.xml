@@ -1,0 +1,147 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_color">
+
+    <!-- Phần trên với tiêu đề và nút back (đặt ở đầu màn hình) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/colorPrimaryLight"
+        android:padding="16dp">
+
+        <!-- Nút Back -->
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_back"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/back_button_description"
+            android:layout_gravity="center_vertical"/>
+
+        <!-- Tiêu đề căn giữa -->
+        <TextView
+            android:id="@+id/pickMealTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Recipe"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <!-- Nội dung công thức -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Tiêu đề món ăn -->
+            <TextView
+                android:id="@+id/recipeTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cheese Baked Ziti Recipe:"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Phần nguyên liệu -->
+            <TextView
+                android:id="@+id/ingredientsTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ingredients:"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/ingredientsList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="• 1 pound (450g) ziti pasta\n• 1 jar (24 oz) marinara sauce\n• 1 cup shredded mozzarella cheese\n• 1/2 cup grated Parmesan cheese\n• 1 cup ricotta cheese\n• 1 teaspoon dried oregano\n• 1 teaspoon dried basil\n• Salt and pepper to taste"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Phần hướng dẫn -->
+            <TextView
+                android:id="@+id/instructionsTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Instructions:"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/instructionsList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. Preheat the oven to 375°F (190°C). Cook the ziti pasta according to package instructions until al dente. Drain and set aside.\n2. In a large bowl, combine the cooked ziti pasta, marinara sauce, ricotta cheese, half of the mozzarella cheese, half of the Parmesan cheese, oregano, basil, salt, and pepper. Mix well.\n3. Transfer the mixture to a baking dish and sprinkle the remaining mozzarella and Parmesan cheese on top.\n4. Cover the dish with foil and bake for 20 minutes. Then remove the foil and bake for an additional 10 minutes until the cheese is melted and bubbly.\n5. Let it cool slightly before serving. Garnish with fresh basil if desired."
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Phần thông tin bổ sung -->
+            <TextView
+                android:id="@+id/preparationTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Preparation Time: 15 minutes"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/cookingTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cooking Time: 30 minutes"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/servings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Servings: 6"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Ghi chú -->
+            <TextView
+                android:id="@+id/notesTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Notes:"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/notesContent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="You can customize this dish by adding cooked meat or vegetables."
+                android:textColor="@color/black"
+                android:textSize="14sp"/>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,140 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="5dp"
+    android:background="@drawable/orange_bg">
+
+    <!-- Avatar và Lời chào -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="16dp">
+
+        <ImageView
+            android:layout_marginLeft="20dp"
+            android:paddingEnd="25dp"
+            android:id="@+id/user_avatar"
+            android:layout_width="100dp"
+        android:layout_height="72dp"
+        android:src="@drawable/ava"
+        android:scaleType="centerCrop"
+
+       />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+        <TextView
+            android:paddingTop="10dp"
+            android:id="@+id/tv_greeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lato_regular"
+            android:gravity="center_vertical"
+            android:text="Welcome"
+            android:textColor="#333333"
+            android:textSize="20sp"
+             /> <!-- Animation fade-in -->
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lato_regular"
+            android:gravity="center_vertical"
+            android:text="Quang Ngoc"
+            android:textColor="#333333"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/tv_question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="20dp"
+        android:paddingLeft="20dp"
+        android:paddingBottom="20dp"
+        android:text="What do you want to eats today ?"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/lato_regular"/> <!-- Animation fade-in -->
+
+    <!-- Danh sách món ăn -->
+    <TextView
+        android:id="@+id/tv_seafood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="20dp"
+        android:text="SEAFOOD"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/lato_regular"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp"
+/> <!-- Animation fade-in -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_seafood"
+        android:layout_width="match_parent"
+        android:layout_height="135dp"
+        android:clipToPadding="false"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp"
+/> <!-- Animation fade-in -->
+
+    <TextView
+        android:id="@+id/tv_vegetarian"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VEGETARIAN"
+        android:paddingLeft="20dp"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/lato_regular"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+/> <!-- Animation fade-in -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_vegetarian"
+        android:layout_width="match_parent"
+        android:layout_height="135dp"
+        android:clipToPadding="false"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp"
+  /> <!-- Animation fade-in -->
+
+    <TextView
+        android:id="@+id/tv_dessert"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DESSERT"
+        android:paddingLeft="20dp"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/lato_regular"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+    /> <!-- Animation fade-in -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_dessert"
+        android:layout_width="match_parent"
+        android:layout_height="135dp"
+        android:clipToPadding="false"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp"
+ /> <!-- Animation fade-in -->
+
+</LinearLayout>

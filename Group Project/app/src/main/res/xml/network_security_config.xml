@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Chấp nhận tất cả các kết nối HTTP -->
+        <domain includeSubdomains="true">192.168.204.67</domain> <!-- Hỗ trợ mọi IP -->
+    </domain-config>
+</network-security-config>
